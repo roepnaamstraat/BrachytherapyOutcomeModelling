@@ -32,7 +32,7 @@ D_aimT  = 90;       % [EQD2]: total CTVHR D90 EQD2
 D_aimNT = 80;       % [EQD2]: total D2cm3 EQD2, e.g., bladder
 n_e     = 25;       % []: number of EBRT fractions
 d_e     = 1.8;      % [Gy]: Gy per EBRT fraction
-aval    = -30;      % []: shape parameter of gEUBED
+aval    = -15;      % []: shape parameter of gEUBED
 
 load("Data\m20250929_RS_WP0_MAT_PatientDataDifferentialDVH_V4.mat");
 N    = 5000;       % number of voxels
